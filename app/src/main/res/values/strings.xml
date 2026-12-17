@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">حاسبة كابتن بلي</string>
+    <string name="accessibility_desc">قراءة سعر ومسافة ووقت الرحلة في تطبيق بلي لتقييمها تلقائياً فوق الشاشة</string>
+</resources>
